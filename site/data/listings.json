@@ -2949,57 +2949,6 @@
    "foster"
   ],
   "age": [
-   "adult"
-  ],
-  "borough": "Bronx",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-10",
-  "hood": "Bronx",
-  "id": "rescue-20466525",
-  "kind": "rescue",
-  "lat": 40.8729,
-  "lon": -73.8278,
-  "org": "New York City Cat Coalition",
-  "petName": "Polly- I need a foster!",
-  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/20466/20466525/104103699.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Polly!",
-  "size": [
-   "medium"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-05",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Polly- I need a foster!",
-  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=20466525",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
    "young"
   ],
   "borough": "Bronx",
@@ -3364,59 +3313,6 @@
    "young"
   ],
   "borough": "Bronx",
-  "breed": "Tuxedo / Mixed (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Bronx",
-  "id": "rescue-21657658",
-  "kind": "rescue",
-  "lat": 40.8729,
-  "lon": -73.8278,
-  "org": "New York City Cat Coalition",
-  "petName": "Alice",
-  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/21657/21657658/101286404.png?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Looking for an entertaining, active, and endlessly playful companion?",
-  "size": [
-   "small"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-08-12",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "friendly"
-  ],
-  "title": "Alice",
-  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=21657658",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "Brooklyn",
   "breed": "Domestic Short Hair (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
@@ -3430,25 +3326,79 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-06",
-  "hood": "Brooklyn",
-  "id": "rescue-21866446",
+  "firstSeen": "2026-12-11",
+  "hood": "Bronx",
+  "id": "rescue-21731430",
   "kind": "rescue",
-  "lat": 40.6011,
-  "lon": -73.9475,
-  "org": "Brooklyn Animal Action",
-  "petName": "Avery",
-  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/21866/21866446/103900948.jpg?width=100",
+  "lat": 40.8729,
+  "lon": -73.8278,
+  "org": "New York City Cat Coalition",
+  "petName": "Bailey",
+  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/21731/21731430/101454526.png?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Avery is playful, curious, loves cuddling in the morning and evening before sleeping, enjoys a window and talks to flies.",
+  "says": "Meet Bailey!",
   "size": [
-   "any"
+   "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-10-27",
+  "sourceUpdated": "2026-08-12",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly"
+  ],
+  "title": "Bailey",
+  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=21731430",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "Bronx",
+  "breed": "Domestic Short Hair (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Bronx",
+  "id": "rescue-21982846",
+  "kind": "rescue",
+  "lat": 40.8729,
+  "lon": -73.8278,
+  "org": "New York City Cat Coalition",
+  "petName": "MooMoo",
+  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/21982/21982846/102027784.png?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet MooMoo!",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-08-12",
   "species": [
    "cat"
   ],
@@ -3456,8 +3406,115 @@
   "startRank": 3,
   "status": "open",
   "temper": [],
-  "title": "Avery",
-  "url": "http://www.brooklynanimalaction.org",
+  "title": "MooMoo",
+  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=21982846",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "Bronx",
+  "breed": "Domestic Short Hair (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Bronx",
+  "id": "rescue-22051936",
+  "kind": "rescue",
+  "lat": 40.8729,
+  "lon": -73.8278,
+  "org": "New York City Cat Coalition",
+  "petName": "Tres",
+  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/22051/22051936/102181816.png?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Tres!",
+  "size": [
+   "small"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-08-12",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly"
+  ],
+  "title": "Tres",
+  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=22051936",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "Bronx",
+  "breed": "Domestic Short Hair (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Bronx",
+  "id": "rescue-22111899",
+  "kind": "rescue",
+  "lat": 40.8729,
+  "lon": -73.8278,
+  "org": "New York City Cat Coalition",
+  "petName": "Maple and Aspen",
+  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/22111/22111899/102318921.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Maple & Aspen!",
+  "size": [
+   "any"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-08-12",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "friendly"
+  ],
+  "title": "Maple and Aspen",
+  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=22111899",
   "when": ""
  },
  {
@@ -3511,161 +3568,6 @@
   ],
   "title": "Olvina",
   "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=22302304",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Brooklyn",
-  "id": "rescue-22310088",
-  "kind": "rescue",
-  "lat": 40.6451,
-  "lon": -73.945,
-  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
-  "petName": "Maelle & Lune",
-  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22310/22310088/102780527.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Maelle (tuxedo, F) and Lune (tabby, F) are two beautiful sisters, and they love each other to the moon and back!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-06-16",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Maelle & Lune",
-  "url": "www.catcafebk.com",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "Bronx",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-07",
-  "hood": "Bronx",
-  "id": "rescue-22319207",
-  "kind": "rescue",
-  "lat": 40.8729,
-  "lon": -73.8278,
-  "org": "New York City Cat Coalition",
-  "petName": "Gia - one eyed beauty",
-  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/22319/22319207/102803438.png?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Gia, a petite and very special girl who is ready to find the loving forever home she deserves.",
-  "size": [
-   "small"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-08-12",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "friendly"
-  ],
-  "title": "Gia - one eyed beauty",
-  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=22319207",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Brooklyn",
-  "id": "rescue-22320734",
-  "kind": "rescue",
-  "lat": 40.6451,
-  "lon": -73.945,
-  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
-  "petName": "Delcie",
-  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22320/22320734/103767265.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Delcie is a chunky and spunky lady whose journey to lap cat status is 95% complete!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-09-28",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Delcie",
-  "url": "www.catcafebk.com",
   "when": ""
  },
  {
@@ -3775,59 +3677,6 @@
    "foster"
   ],
   "age": [
-   "young"
-  ],
-  "borough": "Bronx",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-07",
-  "hood": "Bronx",
-  "id": "rescue-22352025",
-  "kind": "rescue",
-  "lat": 40.8729,
-  "lon": -73.8278,
-  "org": "New York City Cat Coalition",
-  "petName": "Cherokee",
-  "photo": "https://cdn.rescuegroups.org/9151/pictures/animals/22352/22352025/103287012.png?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Cherokee!",
-  "size": [
-   "medium"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-09-25",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "friendly"
-  ],
-  "title": "Cherokee",
-  "url": "https://nyccc.rescuegroups.org/animals/detail?AnimalID=22352025",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
    "senior"
   ],
   "borough": "Brooklyn",
@@ -3871,261 +3720,6 @@
   "status": "open",
   "temper": [],
   "title": "Rumors",
-  "url": "http://www.brooklynanimalaction.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Brooklyn",
-  "id": "rescue-22365983",
-  "kind": "rescue",
-  "lat": 40.6451,
-  "lon": -73.945,
-  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
-  "petName": "Hendrix",
-  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22365/22365983/103486824.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Hendrix – A Gentle, Purring Playmate Who Loves Fetch!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-07-14",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Hendrix",
-  "url": "www.catcafebk.com",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-07",
-  "hood": "Brooklyn",
-  "id": "rescue-22440285",
-  "kind": "rescue",
-  "lat": 40.6011,
-  "lon": -73.9475,
-  "org": "Brooklyn Animal Action",
-  "petName": "Marquis and Majesty",
-  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22440/22440285/103818820.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Marquis (black with some white) is a sweet, curious, and playful little guy.",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-09-13",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Marquis and Majesty",
-  "url": "http://www.brooklynanimalaction.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Medium Hair (medium coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-07",
-  "hood": "Brooklyn",
-  "id": "rescue-22440289",
-  "kind": "rescue",
-  "lat": 40.6011,
-  "lon": -73.9475,
-  "org": "Brooklyn Animal Action",
-  "petName": "Rain",
-  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22440/22440289/103552315.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Rain is simply delightful!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-10-13",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Rain",
-  "url": "http://www.brooklynanimalaction.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Brooklyn",
-  "id": "rescue-22455510",
-  "kind": "rescue",
-  "lat": 40.6011,
-  "lon": -73.9475,
-  "org": "Brooklyn Animal Action",
-  "petName": "Roger",
-  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22455/22455510/103111249.png?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Roger!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-08-17",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Roger",
-  "url": "http://www.brooklynanimalaction.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Brooklyn",
-  "breed": "Domestic Short Hair (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-08",
-  "hood": "Brooklyn",
-  "id": "rescue-22486170",
-  "kind": "rescue",
-  "lat": 40.6011,
-  "lon": -73.9475,
-  "org": "Brooklyn Animal Action",
-  "petName": "Imelda May",
-  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22486/22486170/104005349.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Imelda May is a calico-tabby stunner who is just getting started with her life indoors!",
-  "size": [
-   "any"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-10-20",
-  "species": [
-   "cat"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [],
-  "title": "Imelda May",
   "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
@@ -4245,6 +3839,108 @@
    "adult"
   ],
   "borough": "Brooklyn",
+  "breed": "Domestic Short Hair",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22782196",
+  "kind": "rescue",
+  "lat": 40.6451,
+  "lon": -73.945,
+  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
+  "petName": "Brunnera",
+  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22782/22782196/103836379.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Don't let her grumpy face fool you!",
+  "size": [
+   "any"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-01",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [],
+  "title": "Brunnera",
+  "url": "www.catcafebk.com",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "Brooklyn",
+  "breed": "Domestic Short Hair",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22782856",
+  "kind": "rescue",
+  "lat": 40.6451,
+  "lon": -73.945,
+  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
+  "petName": "Luelle",
+  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22782/22782856/103837723.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Luelle is a very sweet torbie girl, she likes to sleep and gets bursts of energy in the morning and at night, before going back to lounging.",
+  "size": [
+   "any"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-09-16",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [],
+  "title": "Luelle",
+  "url": "www.catcafebk.com",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "adult"
+  ],
+  "borough": "Brooklyn",
   "breed": "Domestic Short Hair (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
@@ -4293,10 +3989,10 @@
    "foster"
   ],
   "age": [
-   "young"
+   "adult"
   ],
-  "borough": "NJ",
-  "breed": "Unknown breed (short coat)",
+  "borough": "Brooklyn",
+  "breed": "Bombay (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4309,143 +4005,34 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939568",
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22819629",
   "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Bambi",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939568/104198232.jpg?width=100",
+  "lat": 40.6011,
+  "lon": -73.9475,
+  "org": "Brooklyn Animal Action",
+  "petName": "Benny",
+  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22819/22819629/103917735.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Say hello to Bambi, an adorable 1–2-year-old, 22 lb boy who's packing his bags in Kentucky and getting ready to make his way to New Jersey in search of his…",
+  "says": "Beautiful Benny is such a sweet boy.",
   "size": [
-   "small"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
-  "species": [
-   "dog"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "calm",
-   "friendly"
-  ],
-  "title": "Bambi",
-  "url": "http://peace4paws.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "NJ",
-  "breed": "Redbone Coonhound / Mixed (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
    "any"
   ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939569",
-  "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Barbie",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939569/104198256.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Barbie!",
-  "size": [
-   "medium"
-  ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
+  "sourceUpdated": "2026-12-09",
   "species": [
-   "dog"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "calm",
-   "friendly",
-   "trained"
-  ],
-  "title": "Barbie",
-  "url": "http://peace4paws.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "young"
-  ],
-  "borough": "NJ",
-  "breed": "Flat-coated Retriever / Mixed (medium coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
-   "any"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939572",
-  "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Bart (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939572/104198289.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Meet Bart!",
-  "size": [
-   "medium"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
-  "species": [
-   "dog"
+   "cat"
   ],
   "src": "rescue",
   "startRank": 3,
   "status": "open",
   "temper": [],
-  "title": "Bart (Foster or Adopter needed!)",
-  "url": "http://peace4paws.org",
+  "title": "Benny",
+  "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
  {
@@ -4455,8 +4042,8 @@
   "age": [
    "young"
   ],
-  "borough": "NJ",
-  "breed": "Pit Bull Terrier / Mixed (short coat)",
+  "borough": "Brooklyn",
+  "breed": "Domestic Short Hair (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4469,38 +4056,34 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939574",
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22820129",
   "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Bodhi (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939574/104198320.jpg?width=100",
+  "lat": 40.6011,
+  "lon": -73.9475,
+  "org": "Brooklyn Animal Action",
+  "petName": "Cafe au Lait",
+  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22820/22820129/103918788.png?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Meet Bodhi, a male pit bull terrier mix with a huge heart and a true survivor’s spirit.",
+  "says": "Cafe au Lait is a laidback cat who loves chin scratches.",
   "size": [
-   "medium"
+   "any"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
+  "sourceUpdated": "2026-11-02",
   "species": [
-   "dog"
+   "cat"
   ],
   "src": "rescue",
   "startRank": 3,
   "status": "open",
-  "temper": [
-   "energetic",
-   "friendly",
-   "trained"
-  ],
-  "title": "Bodhi (Foster or Adopter needed!)",
-  "url": "http://peace4paws.org",
+  "temper": [],
+  "title": "Cafe au Lait",
+  "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
  {
@@ -4510,8 +4093,8 @@
   "age": [
    "young"
   ],
-  "borough": "NJ",
-  "breed": "Poodle (Standard) / Great Pyrenees / Mixed (medium coat)",
+  "borough": "Brooklyn",
+  "breed": "Domestic Short Hair (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4524,37 +4107,34 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939575",
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22844547",
   "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Caesar",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939575/104198329.jpg?width=100",
+  "lat": 40.6011,
+  "lon": -73.9475,
+  "org": "Brooklyn Animal Action",
+  "petName": "Aldric",
+  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22844/22844547/104175775.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Meet Caesar!",
+  "says": "Meet Aldric!",
   "size": [
-   "medium"
+   "any"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
+  "sourceUpdated": "2026-12-09",
   "species": [
-   "dog"
+   "cat"
   ],
   "src": "rescue",
   "startRank": 3,
   "status": "open",
-  "temper": [
-   "calm",
-   "friendly"
-  ],
-  "title": "Caesar",
-  "url": "http://peace4paws.org",
+  "temper": [],
+  "title": "Aldric",
+  "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
  {
@@ -4564,8 +4144,8 @@
   "age": [
    "young"
   ],
-  "borough": "NJ",
-  "breed": "Terrier / Pointer / Mixed (short coat)",
+  "borough": "Brooklyn",
+  "breed": "Russian Blue (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4578,36 +4158,34 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939576",
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22867876",
   "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Coquito (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939576/104198337.jpg?width=100",
+  "lat": 40.6011,
+  "lon": -73.9475,
+  "org": "Brooklyn Animal Action",
+  "petName": "Gracie",
+  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22867/22867876/104028119.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Meet Coquito — your future best friend wrapped in a playful, lovable package Age: 2 years old Breed: Terrier / Pointer mix Weight: 40–50 lbs Coquito is a…",
+  "says": "Meet sweetheart Gracie!",
   "size": [
-   "medium"
+   "any"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
+  "sourceUpdated": "2026-11-20",
   "species": [
-   "dog"
+   "cat"
   ],
   "src": "rescue",
   "startRank": 3,
   "status": "open",
-  "temper": [
-   "energetic"
-  ],
-  "title": "Coquito (Foster or Adopter needed!)",
-  "url": "http://peace4paws.org",
+  "temper": [],
+  "title": "Gracie",
+  "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
  {
@@ -4617,8 +4195,8 @@
   "age": [
    "adult"
   ],
-  "borough": "NJ",
-  "breed": "Beagle / Mixed (short coat)",
+  "borough": "Brooklyn",
+  "breed": "Domestic Short Hair (short coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4631,92 +4209,34 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-11-23",
-  "hood": "Westwood",
-  "id": "rescue-22939577",
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22867886",
   "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Dewy",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939577/104198343.jpg?width=100",
+  "lat": 40.6011,
+  "lon": -73.9475,
+  "org": "Brooklyn Animal Action",
+  "petName": "Norman",
+  "photo": "https://cdn.rescuegroups.org/6404/pictures/animals/22867/22867886/104028133.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
   ],
-  "says": "Meet Dewy!",
+  "says": "Meet Norman!",
   "size": [
-   "medium"
-  ],
-  "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
-  "species": [
-   "dog"
-  ],
-  "src": "rescue",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "calm",
-   "friendly",
-   "trained"
-  ],
-  "title": "Dewy",
-  "url": "http://peace4paws.org",
-  "when": ""
- },
- {
-  "activity": [
-   "foster"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "NJ",
-  "breed": "Pit Bull Terrier / Terrier / Mixed (short coat)",
-  "commit": "flexible",
-  "commitNote": "Foster until adopted, or as agreed with the rescue",
-  "cost": "free",
-  "costNote": "Free; rescues usually cover vet care",
-  "cta": "See this pet",
-  "daypart": [
    "any"
   ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-10",
-  "hood": "Westwood",
-  "id": "rescue-22939618",
-  "kind": "rescue",
-  "lat": 41.0092,
-  "lon": -74.0041,
-  "org": "Peace 4 Paws Inc.",
-  "petName": "Jimmy",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22939/22939618/104198420.jpg?width=100",
-  "prep": "Foster application with the rescue",
-  "requires": [
-   "application"
-  ],
-  "says": "Say hello to Jimmy, a handsome 4-year-old, 55 lb Pit Bull/Terrier mix with a big personality, an even bigger heart, and so much love to give!",
-  "size": [
-   "large"
-  ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-11-22",
+  "sourceUpdated": "2026-12-09",
   "species": [
-   "dog"
+   "cat"
   ],
   "src": "rescue",
   "startRank": 3,
   "status": "open",
-  "temper": [
-   "friendly",
-   "trained"
-  ],
-  "title": "Jimmy",
-  "url": "http://peace4paws.org",
+  "temper": [],
+  "title": "Norman",
+  "url": "http://www.brooklynanimalaction.org",
   "when": ""
  },
  {
@@ -4779,8 +4299,59 @@
   "age": [
    "adult"
   ],
+  "borough": "Brooklyn",
+  "breed": "Domestic Short Hair",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Brooklyn",
+  "id": "rescue-22948079",
+  "kind": "rescue",
+  "lat": 40.6451,
+  "lon": -73.945,
+  "org": "Brooklyn Bridge Animal Welfare Coalition, Inc.",
+  "petName": "Milky Twilight",
+  "photo": "https://cdn.rescuegroups.org/2420/pictures/animals/22948/22948079/104216976.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Milky started off as a shy girl, always hiding under the bed or the couch, she must’ve gone through a lot as she flinched every time her foster tried to pet…",
+  "size": [
+   "any"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-11-26",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [],
+  "title": "Milky Twilight",
+  "url": "www.catcafebk.com",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "adult"
+  ],
   "borough": "Queens",
-  "breed": "Domestic Long Hair (medium coat)",
+  "breed": "Domestic Medium Hair (medium coat)",
   "commit": "flexible",
   "commitNote": "Foster until adopted, or as agreed with the rescue",
   "cost": "free",
@@ -4811,7 +4382,7 @@
    "large"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-09",
+  "sourceUpdated": "2026-12-10",
   "species": [
    "cat"
   ],
@@ -4823,6 +4394,490 @@
   ],
   "title": "Static",
   "url": "http://www.givemeshelterproject.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "adult"
+  ],
+  "borough": "Queens",
+  "breed": "Tabby (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Flushing",
+  "id": "rescue-22979236",
+  "kind": "rescue",
+  "lat": 40.7606,
+  "lon": -73.7968,
+  "org": "Give Me Shelter Project",
+  "petName": "Xander",
+  "photo": "https://cdn.rescuegroups.org/6812/pictures/animals/22979/22979236/104285806.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "MALE/DOB: 11/28/23 Xander climbed onto his rescuer’s lap the moment they met and began purring.",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-11",
+  "species": [
+   "cat"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "friendly"
+  ],
+  "title": "Xander",
+  "url": "http://www.givemeshelterproject.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Unknown breed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979940",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Bambi",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979940/104287778.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Say hello to Bambi, an adorable 1–2-year-old, 22 lb boy who's packing his bags in Kentucky and getting ready to make his way to New Jersey in search of his…",
+  "size": [
+   "small"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly"
+  ],
+  "title": "Bambi",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Redbone Coonhound / Mixed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979941",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Barbie",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979941/104287788.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Barbie!",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly",
+   "trained"
+  ],
+  "title": "Barbie",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Flat-coated Retriever / Mixed (medium coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979943",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Bart (Foster or Adopter needed!)",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979943/104287801.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Bart!",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [],
+  "title": "Bart (Foster or Adopter needed!)",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Pit Bull Terrier / Mixed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979946",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Bodhi (Foster or Adopter needed!)",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979946/104287836.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Bodhi, a male pit bull terrier mix with a huge heart and a true survivor’s spirit.",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "energetic",
+   "friendly",
+   "trained"
+  ],
+  "title": "Bodhi (Foster or Adopter needed!)",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Poodle (Standard) / Great Pyrenees / Mixed (medium coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979947",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Caesar",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979947/104287843.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Caesar!",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly"
+  ],
+  "title": "Caesar",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "young"
+  ],
+  "borough": "NJ",
+  "breed": "Terrier / Pointer / Mixed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979948",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Coquito (Foster or Adopter needed!)",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979948/104287851.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Coquito — your future best friend wrapped in a playful, lovable package Age: 2 years old Breed: Terrier / Pointer mix Weight: 40–50 lbs Coquito is a…",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "energetic"
+  ],
+  "title": "Coquito (Foster or Adopter needed!)",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "adult"
+  ],
+  "borough": "NJ",
+  "breed": "Beagle / Mixed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979950",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Dewy",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979950/104287856.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Meet Dewy!",
+  "size": [
+   "medium"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "calm",
+   "friendly",
+   "trained"
+  ],
+  "title": "Dewy",
+  "url": "http://peace4paws.org",
+  "when": ""
+ },
+ {
+  "activity": [
+   "foster"
+  ],
+  "age": [
+   "adult"
+  ],
+  "borough": "NJ",
+  "breed": "Pit Bull Terrier / Terrier / Mixed (short coat)",
+  "commit": "flexible",
+  "commitNote": "Foster until adopted, or as agreed with the rescue",
+  "cost": "free",
+  "costNote": "Free; rescues usually cover vet care",
+  "cta": "See this pet",
+  "daypart": [
+   "any"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-11",
+  "hood": "Westwood",
+  "id": "rescue-22979951",
+  "kind": "rescue",
+  "lat": 41.0092,
+  "lon": -74.0041,
+  "org": "Peace 4 Paws Inc.",
+  "petName": "Jimmy",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979951/104287867.jpg?width=100",
+  "prep": "Foster application with the rescue",
+  "requires": [
+   "application"
+  ],
+  "says": "Say hello to Jimmy, a handsome 4-year-old, 55 lb Pit Bull/Terrier mix with a big personality, an even bigger heart, and so much love to give!",
+  "size": [
+   "large"
+  ],
+  "source": "RescueGroups.org",
+  "sourceUpdated": "2026-12-10",
+  "species": [
+   "dog"
+  ],
+  "src": "rescue",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "friendly",
+   "trained"
+  ],
+  "title": "Jimmy",
+  "url": "http://peace4paws.org",
   "when": ""
  }
 ]
