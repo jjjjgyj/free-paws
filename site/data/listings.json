@@ -202,60 +202,6 @@
  },
  {
   "activity": [
-   "walk"
-  ],
-  "age": [
-   "adult"
-  ],
-  "borough": "Manhattan",
-  "breed": "Pit bull",
-  "commit": "weekly",
-  "commitNote": "One 30 to 60 minute visit a week; PAWS NY asks for about 6 months",
-  "cost": "free",
-  "costNote": "Free",
-  "daypart": [
-   "midday",
-   "evening"
-  ],
-  "days": [
-   "weekday",
-   "weekend"
-  ],
-  "firstSeen": "2026-12-18",
-  "hood": "2nd Ave and E 112th St, New York",
-  "id": "paws-048bf48110a2",
-  "kind": "neighbor",
-  "lat": 40.7918,
-  "lon": -73.9448,
-  "org": "PAWS NY",
-  "petName": "Blue",
-  "prep": "One-hour virtual orientation, 18+, proof of COVID-19 vaccination. Dates at pawsny.org/volunteer",
-  "requires": [
-   "orientation"
-  ],
-  "says": "Blue is a friendly blue nose pitbull who would love more exercise!",
-  "size": [
-   "medium",
-   "large"
-  ],
-  "source": "via Points of Light",
-  "sourceUpdated": "2025-09-30",
-  "species": [
-   "dog"
-  ],
-  "src": "paws",
-  "startRank": 3,
-  "status": "open",
-  "temper": [
-   "friendly",
-   "energetic"
-  ],
-  "title": "Blue",
-  "url": "https://engage.pointsoflight.org/opportunities/68-a46ed0f3-2aaf-3dec-db44-048bf48110a2",
-  "when": "Monday-Sunday, afternoons and evenings: 12pm to 7pm"
- },
- {
-  "activity": [
    "walk",
    "visit"
   ],
@@ -772,6 +718,60 @@
   "title": "Phoenix",
   "url": "https://engage.pointsoflight.org/opportunities/68-43905ad7-f9d2-ab98-01c4-bc4d33fa8fe2",
   "when": "Mon, Tues, Wed, Thurs, Fri, Sat, Sun: 5:30pm to 7pm"
+ },
+ {
+  "activity": [
+   "walk"
+  ],
+  "age": [
+   "adult"
+  ],
+  "borough": "Manhattan",
+  "breed": "Pit bull",
+  "commit": "weekly",
+  "commitNote": "One 30 to 60 minute visit a week; PAWS NY asks for about 6 months",
+  "cost": "free",
+  "costNote": "Free",
+  "daypart": [
+   "midday",
+   "evening"
+  ],
+  "days": [
+   "weekday",
+   "weekend"
+  ],
+  "firstSeen": "2026-12-21",
+  "hood": "2nd Ave and E 112th St, New York",
+  "id": "paws-c0f08093203b",
+  "kind": "neighbor",
+  "lat": 40.7918,
+  "lon": -73.9448,
+  "org": "PAWS NY",
+  "petName": "Blue",
+  "prep": "One-hour virtual orientation, 18+, proof of COVID-19 vaccination. Dates at pawsny.org/volunteer",
+  "requires": [
+   "orientation"
+  ],
+  "says": "Blue is a friendly blue nose pitbull who would love more exercise!",
+  "size": [
+   "medium",
+   "large"
+  ],
+  "source": "via Points of Light",
+  "sourceUpdated": "2025-09-09",
+  "species": [
+   "dog"
+  ],
+  "src": "paws",
+  "startRank": 3,
+  "status": "open",
+  "temper": [
+   "friendly",
+   "energetic"
+  ],
+  "title": "Blue",
+  "url": "https://engage.pointsoflight.org/opportunities/68-a5413c41-af1f-1152-72ff-c0f08093203b",
+  "when": "Monday-Sunday, afternoons and evenings: 12pm to 7pm"
  },
  {
   "activity": [
@@ -4472,15 +4472,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-11",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979941",
+  "id": "rescue-23005846",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Barbie",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979941/104287788.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005846/104347850.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4490,7 +4490,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4527,15 +4527,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-11",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979943",
+  "id": "rescue-23005847",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Bart (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979943/104287801.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005847/104347867.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4545,7 +4545,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4578,15 +4578,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-11",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979946",
+  "id": "rescue-23005853",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Bodhi (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979946/104287836.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005853/104347888.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4596,7 +4596,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4633,15 +4633,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-11",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979947",
+  "id": "rescue-23005854",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Caesar",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979947/104287843.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005854/104347913.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4651,7 +4651,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4687,15 +4687,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-14",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979948",
+  "id": "rescue-23005855",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Coquito (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979948/104287851.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005855/104347944.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4705,7 +4705,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-12",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4740,15 +4740,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-11",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979951",
+  "id": "rescue-23005858",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Jimmy",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979951/104287867.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005858/104347958.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4758,7 +4758,7 @@
    "large"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4794,15 +4794,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-13",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979973",
+  "id": "rescue-23005862",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Rubix (Foster or Adopter needed!)",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979973/104287916.png?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005862/104347988.png?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4812,7 +4812,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
@@ -4848,15 +4848,15 @@
    "weekday",
    "weekend"
   ],
-  "firstSeen": "2026-12-20",
+  "firstSeen": "2026-12-21",
   "hood": "Westwood",
-  "id": "rescue-22979974",
+  "id": "rescue-23005863",
   "kind": "rescue",
   "lat": 41.0092,
   "lon": -74.0041,
   "org": "Peace 4 Paws Inc.",
   "petName": "Rune",
-  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/22979/22979974/104287922.jpg?width=100",
+  "photo": "https://cdn.rescuegroups.org/5948/pictures/animals/23005/23005863/104347996.jpg?width=100",
   "prep": "Foster application with the rescue",
   "requires": [
    "application"
@@ -4866,7 +4866,7 @@
    "medium"
   ],
   "source": "RescueGroups.org",
-  "sourceUpdated": "2026-12-10",
+  "sourceUpdated": "2026-12-21",
   "species": [
    "dog"
   ],
